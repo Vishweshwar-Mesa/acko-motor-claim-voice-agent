@@ -1,0 +1,27 @@
+{
+  "name": "get_claim_status",
+  "description": "Use this when a verified caller asks where a claim stands. Before speaking, check that the returned policy_number equals the verified one.",
+  "pre_call_message": "Let me check. मैं देखती हूँ।",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "claim_id": {
+        "type": "string",
+        "description": "Format CLM-5002. If only digits are said, send the digits."
+      }
+    },
+    "required": [
+      "claim_id"
+    ]
+  },
+  "key": "custom_task",
+  "value": {
+    "method": "GET",
+    "param": {
+      "claim_id": "%(claim_id)s"
+    },
+    "url": "https://api-production-ace1b4c4.up.railway.app/v1/insurance/claims",
+    "api_token": "Bearer <SANDBOX_KEY>",
+    "headers": {}
+  }
+}

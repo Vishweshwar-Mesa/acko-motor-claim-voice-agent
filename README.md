@@ -1,1 +1,29 @@
-# acko-motor-claim-voice-agent
+# Acko motor claim voice agent
+
+Inbound voice agent built on Bolna for a Mesa School case study. Mock API and mock data. Not affiliated with or endorsed by Acko.
+
+**Status:** being built. No test calls run yet.
+
+## Contents
+- [Prompt and welcome message](prompts/agent_prompt.md)
+- [Tool JSON](tools/)
+- [Components map](docs/ARCHITECTURE.md)
+- [Eval set](evals/eval_set.md) and [test log](evals/test_log.md)
+- [One pager](docs/ONE_PAGER.md)
+
+## Tools
+| Tool | Method and path | When | Type |
+|---|---|---|---|
+| verify_policy | GET /v1/insurance/policies | First | Read |
+| get_claim_status | GET /v1/insurance/claims | Status question, after verifying | Read |
+| file_claim | POST /v1/insurance/claims | After read-back and a clear yes | Write |
+| Transfer Call | Bolna built-in | Injury, dispute, two failed checks | Handoff |
+
+## Setup
+1. Create a Bolna agent and add English and Hindi.
+2. Paste the welcome message and prompt.
+3. Add each tool JSON, replacing `<SANDBOX_KEY>` inside Bolna only.
+4. Add Transfer Call.
+5. Save, then run the eval set.
+
+No keys are stored in this repo.
