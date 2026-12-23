@@ -15,3 +15,4 @@
 - 2026-12-23: What: lapsed policy now offers a renewal call before the transfer line; eval case 6 updated. Why: the case pack asks for the offer. How: prompt updated in Bolna and repo. Not yet tested.
 - 2026-12-23: Added docs/pitch_deck.pdf so the testing queue has a public deck link.
 - 2026-12-23: What: agent now mentions an open claim and checks it is a new accident before filing. Why: avoid a duplicate claim. How: prompt updated in Bolna and repo. Not yet tested.
+- 2026-12-23: README now shows the architecture diagram and notes the updated transfer instruction.

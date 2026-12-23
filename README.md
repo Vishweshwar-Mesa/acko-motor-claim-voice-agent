@@ -2,7 +2,7 @@
 
 Inbound voice agent built on Bolna for a Mesa School case study. Mock API and mock data. Not affiliated with or endorsed by Acko.
 
-**Status:** being built. No test calls run yet.
+**Status:** built in Bolna. No test calls run yet.
 
 ## Contents
 - [Prompt and welcome message](prompts/agent_prompt.md)
@@ -11,6 +11,22 @@ Inbound voice agent built on Bolna for a Mesa School case study. Mock API and mo
 - [Eval set](evals/eval_set.md) and [test log](evals/test_log.md)
 - [One pager](docs/ONE_PAGER.md)
 
+## Architecture
+```mermaid
+flowchart LR
+  C[Caller: English or Hindi] --> B[Bolna: speech to text, turn taking]
+  B --> L[Language model: prompt and tool choice]
+  L --> V[verify_policy]
+  L --> S[get_claim_status]
+  L --> F[file_claim, after a clear yes]
+  V --> A[(Mock claim API)]
+  S --> A
+  F --> A
+  L --> H[Announced transfer: reason spoken, call ends]
+  L --> T[Bolna: text to speech] --> C
+  B --> M[Call History and test log]
+```
+
 ## Tools
 | Tool | Method and path | When | Type |
 |---|---|---|---|
@@ -18,6 +34,8 @@ Inbound voice agent built on Bolna for a Mesa School case study. Mock API and mo
 | get_claim_status | GET /v1/insurance/claims | Status question, after verifying | Read |
 | file_claim | POST /v1/insurance/claims | After read-back and a clear yes | Write |
 | Announced transfer (no tool) | Agent says the reason, then ends the call | Injury, dispute, two failed checks, system failure, lapsed policy, caller asks | Handoff, simulated |
+
+**Transfer:** the updated exam instruction is that the agent only says the call is being transferred, gives the reason and ends the call. No live transfer is made.
 
 ## Setup
 1. Create a Bolna agent and add English and Hindi.
