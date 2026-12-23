@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-23: What: the "not registered, register before you go?" question only when a claim was started, and yes/okay carries on; answer the caller first, never repeat a sentence; clearer refusal for another person's claim. Why: 12:18 web call. How: Bolna update_agent. Not yet retested by voice.
+
 - 2026-12-23: Fixes from the first voice calls. What: no repeat questions, ask only for the changed part, say "your" in the read-back, one transfer reason, wait for all six policy digits; endpointing 200 to 500 ms and linear delay 300 to 400 ms; language switch line shortened; transcriber keywords added. Why: seen or reported on web calls. How: Bolna update_agent and web UI. Not yet retested by voice.
 
 - 2026-12-23: Prompt fixes after text testing. What: company context and today's date variable; Indian day-first dates; Hindi "kal" means yesterday; no extra date confirmation; unknown claim wording; read-back starts with the policy number; other languages are not treated as injury; silence is never a yes. Why: each came from a failed or weak text test, except silence (user asked). How: Bolna update_agent, copied to prompts/agent_prompt.md. Silence itself is handled by the Bolna setting (ask after 10 s, hang up at 30 s), not yet tested by voice.

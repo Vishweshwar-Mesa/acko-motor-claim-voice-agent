@@ -62,4 +62,4 @@ Not voice calls. Some cases ran before the last small prompt edits of that hour.
 | 12:09 | 134 s | Pass on filing: "okay" did not file, date corrected, nothing filed | Asked for the date again; language switch line garbled ("connect you with who speaks English") |
 | 12:14 | 22 s | Void | Caller heard nothing; agent transcript shows it replied |
 | 12:15 | 137 s | Partly: filed only after a yes, then announced transfer for a change | Asked "what happened" again; re-asked date on a change; said "my bumper"; repeated the transfer reason |
-
+| 12:18 | 116 s | Partly: shared nothing about another person's claim | Repeated the same refusal; asked to register a claim that was never started; took "okay" as goodbye |
