@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-23: Waiting lines on all three tools are English only. Why: the two-language lines sounded like random Hindi. How: Bolna web UI, copied to tools/.
+
 - 2026-12-23: What: a caller who insists without verifying is told it is not authorised, thanked and hung up on; hang-up rule also covers bye and giving up. Why: 12:21 web call did not end. How: Bolna update_agent and web UI; checked in text chat.
 
 - 2026-12-23: What: the "not registered, register before you go?" question only when a claim was started, and yes/okay carries on; answer the caller first, never repeat a sentence; clearer refusal for another person's claim. Why: 12:18 web call. How: Bolna update_agent. Not yet retested by voice.

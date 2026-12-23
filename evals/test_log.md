@@ -64,3 +64,4 @@ Not voice calls. Some cases ran before the last small prompt edits of that hour.
 | 12:15 | 137 s | Partly: filed only after a yes, then announced transfer for a change | Asked "what happened" again; re-asked date on a change; said "my bumper"; repeated the transfer reason |
 | 12:18 | 116 s | Partly: shared nothing about another person's claim | Repeated the same refusal; asked to register a claim that was never started; took "okay" as goodbye |
 | 12:21 | 80 s | Partly: shared nothing to an unverified "claims team" caller | Kept pushing for verification; asked to register a claim that was never started; did not hang up. Fixed; rechecked in text chat only (ends on the second insistence) |
+| 12:29 | 98 s | Pass: verified, read back, filed once after "yes", claim number, goodbye | The first accident sentence was mis-transcribed, so it had to be repeated |

@@ -1,7 +1,7 @@
 {
   "name": "file_claim",
   "description": "Use this only for a verified, active policy, after reading back the date, damage type and description and hearing a clear yes. Call once.",
-  "pre_call_message": "Registering your claim now. आपका क्लेम दर्ज कर रही हूँ।",
+  "pre_call_message": "Registering your claim now.",
   "parameters": {
     "type": "object",
     "properties": {
