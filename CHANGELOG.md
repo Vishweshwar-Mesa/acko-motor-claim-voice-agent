@@ -11,3 +11,4 @@
 - 2026-12-23: Added handoff_to_human (Telegram support desk) in place of live transfer, so a colleague follows up and the caller does not have to call anyone. Prompt rewritten in Bolna for both languages; handoff retries once. Not yet tested.
 
 - 2026-12-23: Transfer is now announced only (user's instruction): the agent says the reason and ends the call. Removed the handoff_to_human Telegram tool; no transfer, Telegram or email. Not yet tested.
+- 2026-12-23 11:15: What: Hindi versions of the fixed lines added to the prompt; silence hang-up 15 to 30 s; final call message softened in English and added in Hindi. Why: fixed lines risked being spoken in English; callers looking for documents could be cut off; the old closing sounded cold. How: prompt via Bolna connector, settings via Bolna web UI, read back with get_agent. Not yet tested on a call.
