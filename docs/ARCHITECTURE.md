@@ -10,7 +10,7 @@ flowchart LR
   V --> A[(Mock claim API)]
   S --> A
   F --> A
-  L --> H[Human: transfer call]
+  L --> H[Announced transfer: reason spoken, call ends]
   L --> T[Bolna: text to speech] --> C
   B --> M[Call History and test log]
 ```

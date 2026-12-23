@@ -17,13 +17,13 @@ Inbound voice agent built on Bolna for a Mesa School case study. Mock API and mo
 | verify_policy | GET /v1/insurance/policies | First | Read |
 | get_claim_status | GET /v1/insurance/claims | Status question, after verifying | Read |
 | file_claim | POST /v1/insurance/claims | After read-back and a clear yes | Write |
-| Transfer Call | Bolna built-in | Injury, dispute, two failed checks | Handoff |
+| Announced transfer (no tool) | Agent says the reason, then ends the call | Injury, dispute, two failed checks, system failure, lapsed policy, caller asks | Handoff, simulated |
 
 ## Setup
 1. Create a Bolna agent and add English and Hindi.
 2. Paste the welcome message and prompt.
 3. Add each tool JSON, replacing `<SANDBOX_KEY>` inside Bolna only.
-4. Add Transfer Call.
+4. Turn on hang up using a prompt, so the call ends after the transfer line.
 5. Save, then run the eval set.
 
 No keys are stored in this repo.
