@@ -10,6 +10,7 @@ Inbound voice agent built on Bolna for a Mesa School case study. Mock API and mo
 - [Components map](docs/ARCHITECTURE.md)
 - [Eval set](evals/eval_set.md) and [test log](evals/test_log.md)
 - [One pager](docs/ONE_PAGER.md)
+- [Test call script](docs/TEST_SCRIPT.md) and [feedback loop](docs/FEEDBACK_LOOP.md)
 
 ## Architecture
 ```mermaid
