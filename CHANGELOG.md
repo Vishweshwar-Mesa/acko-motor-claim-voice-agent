@@ -22,3 +22,4 @@
 - 2026-12-23: Deck problem slide: added a sourced cross-check for the human call cost and said which figures have no public source.
 - 2026-12-23: Test script rewritten as spoken lines per call, with a clean demo call to record and injury raised mid-claim.
 - 2026-12-23: Test script rebuilt to try to break the agent (18 attack calls, then 1 clean pass), back in table form.
+- 2026-12-23: Before any test call, added off-script handling to the live prompt (both languages): return to the current step, no invented answers, no second filing, bye before filing, hidden or third-person injury. Test script is now a two-sided conversation.
