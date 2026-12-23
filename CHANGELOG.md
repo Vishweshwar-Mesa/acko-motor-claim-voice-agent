@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-23: Language auto-detection back on; agent stays in English unless a whole Hindi sentence or a request; Hindi hand-in word is 'Okay.'. Why: a caller who simply speaks Hindi must be followed, and nobody else moved. How: prompt and Bolna Languages & Voice.
+
 - 2026-12-23: Filing only on a real yes (not 'ok'), one claim per call, language switches only when the caller asks. Why: the 12:55 call filed on 'ok', filed twice and switched to Hindi. How: prompt, and Bolna Languages & Voice setting.
 
 - 2026-12-23: A 'no' or unclear answer to the safety question now asks if anyone is hurt; any mention of injury triggers 112 and transfer at once. Why: the 12:52 call took 'no no' as safe. How: prompt.
