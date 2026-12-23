@@ -55,3 +55,11 @@ Not voice calls. Some cases ran before the last small prompt edits of that hour.
 | Read-back fields | Partly, then Pass | English read-back left out the policy number; fixed |
 | 20 Health insurance | Pass | Noisy room not tested |
 | 16, 17, 19 | Not run | 401 needs a test copy; tool delay and interruption need voice |
+
+## Voice calls (Bolna web call, 23 Dec)
+| Time (IST) | Length | Result | What was seen |
+|---|---|---|---|
+| 12:09 | 134 s | Pass on filing: "okay" did not file, date corrected, nothing filed | Asked for the date again; language switch line garbled ("connect you with who speaks English") |
+| 12:14 | 22 s | Void | Caller heard nothing; agent transcript shows it replied |
+| 12:15 | 137 s | Partly: filed only after a yes, then announced transfer for a change | Asked "what happened" again; re-asked date on a change; said "my bumper"; repeated the transfer reason |
+
