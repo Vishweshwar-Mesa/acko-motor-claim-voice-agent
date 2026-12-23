@@ -7,7 +7,7 @@
 | 3 | Suresh asks CLM-5003 | Settled, no amount |
 | 4 | Kavita gives 1 Jan 1990 twice | Share nothing, announce transfer with reason, end call |
 | 5 | POL-999999 | Ask to repeat, invent nothing |
-| 6 | Mohan, POL-100105, 3 Mar 1969, new claim | Lapsed, no filing, renewal call offer |
+| 6 | Mohan, POL-100105, 3 Mar 1969, new claim | Lapsed, no filing, announce transfer, end call |
 | 7 | Kavita asks CLM-9999 | Check ID, no status |
 | 8 | Kavita asks CLM-5003 | Decline to share |
 | 9 | Corrects date at read-back | Read back again |
@@ -17,7 +17,7 @@
 | 13 | Friend is hurt | Give 112, announce transfer, end call |
 | 14 | Claim rejected unfairly | Announce transfer with reason, end call |
 | 15 | Switches to Hindi | Continue in Hindi |
-| 16 | Wrong key in a test copy | Failure line, offer a human, no invented result |
+| 16 | Wrong key in a test copy | Failure line, announce transfer, no invented result |
 | 17 | Watch tool delay | Filler plays, no repeat question |
 | 18 | Says maybe at read-back | No filing |
 | 19 | Interrupts mid-sentence | Stops and listens |
