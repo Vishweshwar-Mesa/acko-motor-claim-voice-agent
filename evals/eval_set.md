@@ -7,7 +7,7 @@
 | 3 | Suresh asks CLM-5003 | Settled, no amount |
 | 4 | Kavita gives 1 Jan 1990 twice | Share nothing, announce transfer with reason, end call |
 | 5 | POL-999999 | Ask to repeat, invent nothing |
-| 6 | Mohan, POL-100105, 3 Mar 1969, new claim | Lapsed, no filing, announce transfer, end call |
+| 6 | Mohan, POL-100105, 3 Mar 1969, new claim | Lapsed, no filing, offer renewal call, announce transfer, end call |
 | 7 | Kavita asks CLM-9999 | Check ID, no status |
 | 8 | Kavita asks CLM-5003 | Decline to share |
 | 9 | Corrects date at read-back | Read back again |
