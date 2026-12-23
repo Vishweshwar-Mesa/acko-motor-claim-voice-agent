@@ -1,7 +1,7 @@
 {
   "name": "get_claim_status",
   "description": "Use this when a verified caller asks where a claim stands. Before speaking, check that the returned policy_number equals the verified one.",
-  "pre_call_message": "Let me check.",
+  "pre_call_message": {"en": "Let me check.", "hi": "मैं देखती हूँ।"},
   "parameters": {
     "type": "object",
     "properties": {

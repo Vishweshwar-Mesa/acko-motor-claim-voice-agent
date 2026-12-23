@@ -1,7 +1,7 @@
 {
   "name": "verify_policy",
   "description": "Use this first, as soon as the caller has given their policy number and date of birth. Returns verified, policy_status and open claims. Share nothing unless verified is true.",
-  "pre_call_message": "One moment.",
+  "pre_call_message": {"en": "One moment.", "hi": "एक क्षण।"},
   "parameters": {
     "type": "object",
     "properties": {
