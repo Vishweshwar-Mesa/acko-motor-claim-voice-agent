@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-23: A 'no' or unclear answer to the safety question now asks if anyone is hurt; any mention of injury triggers 112 and transfer at once. Why: the 12:52 call took 'no no' as safe. How: prompt.
+
 - 2026-12-23: Verification warning at most once, then refuse and end; Hindi refusal goodbye added; hang-up only after the whole goodbye is spoken. Why: found on the 12:49 call. How: prompt and Bolna Agent tab hang-up instruction.
 
 - 2026-12-23: Once in Hindi the agent stays in Hindi through pauses and English numbers or single words. Why: it slipped back to English on the 12:45 call. How: prompt, live in Bolna and copied here.

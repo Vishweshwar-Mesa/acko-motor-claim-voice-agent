@@ -71,3 +71,4 @@ Not voice calls. Some cases ran before the last small prompt edits of that hour.
 | 12:42 | 25 s | Fail: dropped after switching to Hindi (same transcription error, before the transcriber change) | Fixed by the change |
 | 12:45 | 188 s | Pass: full Hindi call, verified, read back, date corrected, filed once after "darj kijiye", no amount promised, ended | "Hello" got the refusal line in two languages; said it was verifying; chose 21 Dec from "parso tarso" without asking. Prompt updated, not yet retested |
 | 12:49 | 84 s | Partly: shared nothing without verification and ended | Gave the warning three times before refusing; caller did not hear the goodbye. Prompt and hang-up instruction changed, not yet retested |
+| 12:52 | 59 s | Partly: gave the 112 line, said it was transferring, ended | Took "no no" to "is everyone safe?" as yes; gave the verification warning to "my friend"; asked "is anyone hurt?" after bleeding was mentioned. Prompt changed, not yet retested |
