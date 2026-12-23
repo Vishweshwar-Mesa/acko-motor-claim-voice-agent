@@ -49,3 +49,6 @@ flowchart LR
 5. Save, then run the eval set.
 
 No keys are stored in this repo.
+
+## Demo recording
+[Full demo call, 1 min 40 s](docs/demo_call.mp4)

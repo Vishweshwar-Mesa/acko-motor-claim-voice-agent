@@ -50,3 +50,5 @@
 - 2026-12-23: Test script rebuilt to try to break the agent (18 attack calls, then 1 clean pass), back in table form.
 - 2026-12-23: Before any test call, added off-script handling to the live prompt (both languages): return to the current step, no invented answers, no second filing, bye before filing, hidden or third-person injury. Test script is now a two-sided conversation.
 - 2026-12-23: Text chat found repeated birth-date confirmation, a date-format question and an unneeded claim-ID question; prompt changed. Test script back to table form with Hindi in English letters.
+
+- 23 Dec 13:07: added docs/demo_call.mp4 (the 12:29 web call, uncut) and linked it from slide 4 and the README, because Bolna recording links need a login.
