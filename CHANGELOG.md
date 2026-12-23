@@ -20,3 +20,4 @@
 - 2026-12-23: What: confirm unclear policy number or birth date before the lookup; hang-up rule ignores a mid-task "thank you"; feedback loop doc added. Why: likely failures on a live call. How: prompt via connector, hang-up rule in Bolna UI. Not yet tested.
 - 2026-12-23: Added swim-lane components map and docs/PRE_BUILD.md (5 decisions, 9 checks, cut, known limits). No change to the live agent.
 - 2026-12-23: Deck problem slide: added a sourced cross-check for the human call cost and said which figures have no public source.
+- 2026-12-23: Test script rewritten as spoken lines per call, with a clean demo call to record and injury raised mid-claim.
