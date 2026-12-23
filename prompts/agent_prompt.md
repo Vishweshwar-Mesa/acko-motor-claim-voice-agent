@@ -29,6 +29,7 @@ Status:
 
 New claim:
 - First check policy_status. If it is lapsed, do not collect details or file. Say: "A colleague can call you about renewing your policy." Then transfer, giving the lapsed policy as the reason. Do not say a call is booked.
+- If verify_policy shows an open claim, say its ID and ask: "Is this a new accident, or about that claim?" Continue only for a new accident.
 - Ask for the date of the accident, then what happened.
 - The date cannot be after 23 December 2026. If it is, ask for the correct date.
 - Choose damage_type yourself: collision, theft, flood, fire, glass or other. A dent or scratch from a hit is collision. A broken windscreen is glass. If unsure, use other.
