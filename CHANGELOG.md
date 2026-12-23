@@ -23,3 +23,4 @@
 - 2026-12-23: Test script rewritten as spoken lines per call, with a clean demo call to record and injury raised mid-claim.
 - 2026-12-23: Test script rebuilt to try to break the agent (18 attack calls, then 1 clean pass), back in table form.
 - 2026-12-23: Before any test call, added off-script handling to the live prompt (both languages): return to the current step, no invented answers, no second filing, bye before filing, hidden or third-person injury. Test script is now a two-sided conversation.
+- 2026-12-23: Text chat found repeated birth-date confirmation, a date-format question and an unneeded claim-ID question; prompt changed. Test script back to table form with Hindi in English letters.
