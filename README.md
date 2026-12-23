@@ -8,11 +8,14 @@ Inbound voice agent built on Bolna for a Mesa School case study. Mock API and mo
 - [Prompt and welcome message](prompts/agent_prompt.md)
 - [Tool JSON](tools/)
 - [Components map](docs/ARCHITECTURE.md)
+- [Pre-build decisions, 9 checks and limits](docs/PRE_BUILD.md)
 - [Eval set](evals/eval_set.md) and [test log](evals/test_log.md)
 - [One pager](docs/ONE_PAGER.md)
 - [Test call script](docs/TEST_SCRIPT.md) and [feedback loop](docs/FEEDBACK_LOOP.md)
 
 ## Architecture
+![Components map](docs/components_map.png)
+
 ```mermaid
 flowchart LR
   C[Caller: English or Hindi] --> B[Bolna: speech to text, turn taking]

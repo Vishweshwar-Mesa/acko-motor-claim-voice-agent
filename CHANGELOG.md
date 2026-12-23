@@ -18,3 +18,4 @@
 - 2026-12-23: README now shows the architecture diagram and notes the updated transfer instruction.
 - 2026-12-23: Added docs/TEST_SCRIPT.md, the call script for the testing visits. No calls run yet.
 - 2026-12-23: What: confirm unclear policy number or birth date before the lookup; hang-up rule ignores a mid-task "thank you"; feedback loop doc added. Why: likely failures on a live call. How: prompt via connector, hang-up rule in Bolna UI. Not yet tested.
+- 2026-12-23: Added swim-lane components map and docs/PRE_BUILD.md (5 decisions, 9 checks, cut, known limits). No change to the live agent.

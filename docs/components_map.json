@@ -1,0 +1,10 @@
+{"programme":"MESA PGP - AI and its Applications","title":"Acko motor claim voice agent - Components Map","caption":"Inbound claim line",
+"actors":[
+{"name":"Caller","role":"Policy holder","stage":"Trigger","lines":["Calls after accident,","theft or flood"]},
+{"name":"Bolna","role":"STT, turn taking","stage":"Input","lines":["Deepgram (English)","Bolna Syl (Hindi)"]},
+{"name":"Claim API","role":"Mock records","stage":"Context","lines":["verify_policy","get_claim_status"]},
+{"name":"Claim API","role":"Write","stage":"Processing","lines":["file_claim after","a clear yes"]},
+{"name":"LLM","role":"GPT-4.1 mini","stage":"AI","lines":["Follows rules,","picks the tool"]},
+{"name":"Agent voice","role":"ElevenLabs","stage":"Output","lines":["Claim ID, status","or transfer notice"]},
+{"name":"Colleague","role":"Human","stage":"Output","lines":["Injury, dispute,","failed checks (announced)"],"gate":true}
+]}
