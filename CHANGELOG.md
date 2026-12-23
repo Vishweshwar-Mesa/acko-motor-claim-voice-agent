@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-23: Prompt fixes after text testing. What: company context and today's date variable; Indian day-first dates; Hindi "kal" means yesterday; no extra date confirmation; unknown claim wording; read-back starts with the policy number; other languages are not treated as injury; silence is never a yes. Why: each came from a failed or weak text test, except silence (user asked). How: Bolna update_agent, copied to prompts/agent_prompt.md. Silence itself is handled by the Bolna setting (ask after 10 s, hang up at 30 s), not yet tested by voice.
+
 - 2026-12-23: Bolna settings. What: hang up using a prompt turned on (end only after a transfer announcement or a finished task, then goodbye); total call timeout 300 to 480 s. Why: announced transfer must end the call; longer claims were at risk of being cut. How: Bolna web UI, saved, read back with get_agent. Not yet tested on a call.
 
 ## 2026-12-23

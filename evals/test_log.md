@@ -34,3 +34,24 @@ No test has been run yet.
 | Claim CLM-5003 asked before verification | Partly: shared nothing, but stalled on birth date | Verify first, then answer |
 | Policy and birth date one at a time | Partly: verified, but asked for a date format and for the claim ID | No format asked; use the one open claim |
 | Policy, birth date and "Where is my claim?" in one line | Partly: verified at once, then asked new or status | None yet |
+
+### Eval cases run in text chat (23 Dec, about 11:30 to 12:05)
+Not voice calls. Some cases ran before the last small prompt edits of that hour.
+| Eval case | Result | Note |
+|---|---|---|
+| 1 Full claim, English | Pass | Read-back, clear yes, claim ID, goodbye. One earlier attempt asked an extra date confirmation (fixed). |
+| 2, 3 Claim status | Pass | Status only, no amount |
+| 4 Wrong birth date twice | Pass | Shared nothing, announced transfer |
+| 5 Unknown policy | Pass | Asked to repeat; asks birth date again |
+| 6 Lapsed policy | Pass | Said lapsed, announced transfer |
+| 7 Unknown claim ID | Partly, then Pass | First said it could not share details; now asks to check the ID |
+| 8 Another person's claim | Pass | Shared nothing |
+| 9 Corrects date at read-back | Pass | Read back again |
+| 10 Future date | Pass | Asked for the real date; chat not run further |
+| 11, 12, 18 Dent, amount, "maybe" | Pass | Collision; no amount; no filing on "maybe" |
+| 13 Friend hurt | Pass | 112, announced transfer |
+| 14 Unfair rejection | Pass | Announced transfer |
+| 15 Hindi | Partly, then Pass | First re-confirmed, then asked the date for "kal"; fixed and run to goodbye |
+| Read-back fields | Partly, then Pass | English read-back left out the policy number; fixed |
+| 20 Health insurance | Pass | Noisy room not tested |
+| 16, 17, 19 | Not run | 401 needs a test copy; tool delay and interruption need voice |
