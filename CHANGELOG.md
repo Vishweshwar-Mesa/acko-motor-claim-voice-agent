@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-23 11:10: Bolna settings. What: hang up using a prompt turned on (end only after a transfer announcement or a finished task, then goodbye); total call timeout 300 to 480 s. Why: announced transfer must end the call; longer claims were at risk of being cut. How: Bolna web UI, saved, read back with get_agent. Not yet tested on a call.
+
 ## 2026-12-23
 - What: first version of prompt, three tool definitions, eval set, components map and notes.
 - Why: exam submission needs them in a public repo.
