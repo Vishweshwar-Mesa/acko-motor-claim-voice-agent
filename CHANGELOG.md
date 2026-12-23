@@ -1,6 +1,6 @@
 # Changelog
 
-- 2026-12-23 11:10: Bolna settings. What: hang up using a prompt turned on (end only after a transfer announcement or a finished task, then goodbye); total call timeout 300 to 480 s. Why: announced transfer must end the call; longer claims were at risk of being cut. How: Bolna web UI, saved, read back with get_agent. Not yet tested on a call.
+- 2026-12-23: Bolna settings. What: hang up using a prompt turned on (end only after a transfer announcement or a finished task, then goodbye); total call timeout 300 to 480 s. Why: announced transfer must end the call; longer claims were at risk of being cut. How: Bolna web UI, saved, read back with get_agent. Not yet tested on a call.
 
 ## 2026-12-23
 - What: first version of prompt, three tool definitions, eval set, components map and notes.
@@ -11,5 +11,5 @@
 - 2026-12-23: Added handoff_to_human (Telegram support desk) in place of live transfer, so a colleague follows up and the caller does not have to call anyone. Prompt rewritten in Bolna for both languages; handoff retries once. Not yet tested.
 
 - 2026-12-23: Transfer is now announced only (user's instruction): the agent says the reason and ends the call. Removed the handoff_to_human Telegram tool; no transfer, Telegram or email. Not yet tested.
-- 2026-12-23 11:15: What: Hindi versions of the fixed lines added to the prompt; silence hang-up 15 to 30 s; final call message softened in English and added in Hindi. Why: fixed lines risked being spoken in English; callers looking for documents could be cut off; the old closing sounded cold. How: prompt via Bolna connector, settings via Bolna web UI, read back with get_agent. Not yet tested on a call.
-- 2026-12-23 11:18: What: lapsed policy now offers a renewal call before the transfer line; eval case 6 updated. Why: the case pack asks for the offer. How: prompt updated in Bolna and repo. Not yet tested.
+- 2026-12-23: What: Hindi versions of the fixed lines added to the prompt; silence hang-up 15 to 30 s; final call message softened in English and added in Hindi. Why: fixed lines risked being spoken in English; callers looking for documents could be cut off; the old closing sounded cold. How: prompt via Bolna connector, settings via Bolna web UI, read back with get_agent. Not yet tested on a call.
+- 2026-12-23: What: lapsed policy now offers a renewal call before the transfer line; eval case 6 updated. Why: the case pack asks for the offer. How: prompt updated in Bolna and repo. Not yet tested.
