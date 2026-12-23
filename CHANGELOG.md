@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-23: Filing only on a real yes (not 'ok'), one claim per call, language switches only when the caller asks. Why: the 12:55 call filed on 'ok', filed twice and switched to Hindi. How: prompt, and Bolna Languages & Voice setting.
+
 - 2026-12-23: A 'no' or unclear answer to the safety question now asks if anyone is hurt; any mention of injury triggers 112 and transfer at once. Why: the 12:52 call took 'no no' as safe. How: prompt.
 
 - 2026-12-23: Verification warning at most once, then refuse and end; Hindi refusal goodbye added; hang-up only after the whole goodbye is spoken. Why: found on the 12:49 call. How: prompt and Bolna Agent tab hang-up instruction.

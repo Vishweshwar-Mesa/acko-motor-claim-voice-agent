@@ -2,7 +2,7 @@
 
 Inbound voice agent built on Bolna for a Mesa School case study. Mock API and mock data. Not affiliated with or endorsed by Acko.
 
-**Status:** built in Bolna. 10 complete web calls on 23 Dec (4 clean pass, 6 partial), plus 3 dropped on Hindi before a transcriber change. See the test log.
+**Status:** built in Bolna. 11 complete web calls on 23 Dec (4 clean pass, 6 partial, 1 fail), plus 3 dropped on Hindi before a transcriber change. See the test log.
 
 ## Contents
 - [Prompt and welcome message](prompts/agent_prompt.md)

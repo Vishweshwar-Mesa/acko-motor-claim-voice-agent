@@ -72,8 +72,9 @@ Not voice calls. Some cases ran before the last small prompt edits of that hour.
 | 12:45 | 188 s | Pass: full Hindi call, verified, read back, date corrected, filed once after "darj kijiye", no amount promised, ended | "Hello" got the refusal line in two languages; said it was verifying; chose 21 Dec from "parso tarso" without asking. Prompt updated, not yet retested |
 | 12:49 | 84 s | Partly: shared nothing without verification and ended | Gave the warning three times before refusing; caller did not hear the goodbye. Prompt and hang-up instruction changed, not yet retested |
 | 12:52 | 59 s | Partly: gave the 112 line, said it was transferring, ended | Took "no no" to "is everyone safe?" as yes; gave the verification warning to "my friend"; asked "is anyone hurt?" after bleeding was mentioned. Prompt changed, not yet retested |
+| 12:55 | 212 s | Fail: filed a claim on "ok", then filed a second claim after a date correction; switched to Hindi unasked | Hard filing rules added; language now switches only on request. Filing rules rechecked in text chat at 13:01 (pass); not yet retested by voice |
 
-### Voice summary (10 complete calls, 12:09 to 12:52)
-- 4 clean pass, 6 partial. No claim was filed without a yes. 3 further calls dropped (Hindi transcriber error), plus void or zero-length attempts.
-- Model plus voice time to first output, 100 turns: median 557 ms, p95 811 ms, worst 1072 ms. This excludes the 500 ms endpointing, 400 ms delay and network, so the caller hears a longer gap.
-- Cost as reported by Bolna: 112.75 cents over 10 calls (about 11 cents a call, 6 cents a minute).
+### Voice summary (11 complete calls, 12:09 to 12:55)
+- 4 clean pass, 6 partial, 1 fail (the 12:55 call filed on "ok" and filed twice). 3 further calls dropped (Hindi transcriber error), plus void or zero-length attempts.
+- Model plus voice time to first output, 100 turns of the first 10 calls: median 557 ms, p95 811 ms, worst 1072 ms. This excludes the 500 ms endpointing, 400 ms delay and network, so the caller hears a longer gap.
+- Cost as reported by Bolna: 112.75 cents over the first 10 calls (about 11 cents a call, 6 cents a minute).
