@@ -16,3 +16,4 @@
 - 2026-12-23: Added docs/pitch_deck.pdf so the testing queue has a public deck link.
 - 2026-12-23: What: agent now mentions an open claim and checks it is a new accident before filing. Why: avoid a duplicate claim. How: prompt updated in Bolna and repo. Not yet tested.
 - 2026-12-23: README now shows the architecture diagram and notes the updated transfer instruction.
+- 2026-12-23: Added docs/TEST_SCRIPT.md, the call script for the testing visits. No calls run yet.
