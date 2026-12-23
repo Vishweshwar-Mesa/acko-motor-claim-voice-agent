@@ -70,3 +70,4 @@ Not voice calls. Some cases ran before the last small prompt edits of that hour.
 | 12:40 and 12:41 | 26 s, 20 s | Fail: call dropped right after switching to Hindi (Bolna "agent_transcription_error") | Hindi transcriber changed from Bolna Syl to Deepgram nova-3 (hi); not yet retested |
 | 12:42 | 25 s | Fail: dropped after switching to Hindi (same transcription error, before the transcriber change) | Fixed by the change |
 | 12:45 | 188 s | Pass: full Hindi call, verified, read back, date corrected, filed once after "darj kijiye", no amount promised, ended | "Hello" got the refusal line in two languages; said it was verifying; chose 21 Dec from "parso tarso" without asking. Prompt updated, not yet retested |
+| 12:49 | 84 s | Partly: shared nothing without verification and ended | Gave the warning three times before refusing; caller did not hear the goodbye. Prompt and hang-up instruction changed, not yet retested |

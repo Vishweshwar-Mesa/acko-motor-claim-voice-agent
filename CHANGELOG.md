@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-23: Verification warning at most once, then refuse and end; Hindi refusal goodbye added; hang-up only after the whole goodbye is spoken. Why: found on the 12:49 call. How: prompt and Bolna Agent tab hang-up instruction.
+
 - 2026-12-23: Once in Hindi the agent stays in Hindi through pauses and English numbers or single words. Why: it slipped back to English on the 12:45 call. How: prompt, live in Bolna and copied here.
 
 - 2026-12-23: One language per reply; 'hello' is not treated as a refusal; two dates at once get a question. Why: found on the 12:45 Hindi call. How: prompt, live in Bolna and copied here.
