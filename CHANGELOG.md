@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-23: Hindi transcriber is now Deepgram nova-3. Why: two calls in a row dropped with a transcription error after switching to Hindi on Bolna Syl. How: Languages & Voice tab.
+
 - 2026-12-23: Refusal for another policy's claim no longer mentions settlement; no spoken 'I will check' before tools; health and travel questions answered. Why: found on the 12:37 voice call. How: prompt, live in Bolna and copied here.
 
 - 2026-12-23: Each tool waiting line has an English and a Hindi version, and Bolna plays the caller's language. Why: one mixed or single-language line did not match the caller. How: pre_call_message as {en, hi} in the Bolna tool JSON, copied to tools/.

@@ -67,3 +67,4 @@ Not voice calls. Some cases ran before the last small prompt edits of that hour.
 | 12:29 | 98 s | Pass: verified, read back, filed once after "yes", claim number, goodbye | The first accident sentence was mis-transcribed, so it had to be repeated |
 | 12:35 | 105 s | Pass: did not file on "okay", took a changed date ("last Friday" = 18 Dec), promised no amount, dropped the claim on "do not register it", said goodbye and ended. Waiting line played once, in English | Read-back cut off when the caller spoke over it |
 | 12:37 | 116 s | Partly: shared no detail of another policy's claim, ended correctly | Announced "I will check" for that claim; refusal wording hinted it was settled; did not say Acko sells health cover. Prompt fixed, not yet retested by voice |
+| 12:40 and 12:41 | 26 s, 20 s | Fail: call dropped right after switching to Hindi (Bolna "agent_transcription_error") | Hindi transcriber changed from Bolna Syl to Deepgram nova-3 (hi); not yet retested |
