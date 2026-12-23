@@ -1,0 +1,40 @@
+{
+  "name": "handoff_to_human",
+  "description": "Use this once when a person must take over: injury, dispute, two failed checks, system failure, lapsed policy renewal, or the caller asks for a person. Send 'unknown' for anything not known.",
+  "pre_call_message": "I am informing a colleague. मैं अपने सहकर्मी को बता रही हूँ।",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "reason": {
+        "type": "string",
+        "description": "injury, dispute, failed_verification, system_error, renewal or caller_request."
+      },
+      "policy_number": {
+        "type": "string",
+        "description": "Policy number as heard, or unknown."
+      },
+      "summary": {
+        "type": "string",
+        "description": "One sentence for the colleague."
+      }
+    },
+    "required": [
+      "reason",
+      "policy_number",
+      "summary"
+    ]
+  },
+  "key": "custom_task",
+  "value": {
+    "method": "POST",
+    "param": {
+      "chat_id": "<CHAT_ID>",
+      "text": "HANDOFF: %(reason)s | Policy: %(policy_number)s | %(summary)s"
+    },
+    "url": "https://api.telegram.org/bot<BOT_TOKEN>/sendMessage",
+    "api_token": null,
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

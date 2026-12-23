@@ -6,3 +6,4 @@
 - How: written from the case pack; welcome message and prompt also set on the Bolna agent. Tools not yet added in Bolna.
 
 - 2026-12-23: Dropped Transfer Call (user: out of scope). Eval cases 4, 13, 14 now expect a spoken redirect to a person, because no live transfer exists.
+- 2026-12-23: Added handoff_to_human (Telegram support desk) in place of live transfer, so a colleague follows up and the caller does not have to call anyone. Prompt rewritten in Bolna for both languages; handoff retries once. Not yet tested.
